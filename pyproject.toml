@@ -1,0 +1,18 @@
+# Workspace root. It has no [project] table, so it's a "virtual" root:
+# it holds shared tooling, and each folder in collectors/ is its own package.
+# Docs: https://docs.astral.sh/uv/concepts/projects/workspaces/
+
+[tool.uv.workspace]
+members = ["collectors/*"]
+
+[dependency-groups]
+dev = [
+  "ruff>=0.17.7",
+  "pytest>=9.2.0",
+]
+
+[tool.ruff]
+line-length = 100
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP", "SIM", "RUF"]

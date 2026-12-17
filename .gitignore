@@ -1,0 +1,12 @@
+# Python
+__pycache__/
+.venv/
+.ruff_cache/
+.pytest_cache/
+dist/
+
+# Secrets: only .env.example is committed
+.env
+
+# Local data volumes (if you ever bind-mount instead of using named volumes)
+data/

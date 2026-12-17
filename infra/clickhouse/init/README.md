@@ -1,0 +1,3 @@
+SQL files here run once, in name order, the first time the ClickHouse
+container starts with an empty data volume (`/docker-entrypoint-initdb.d`).
+Name them `001_*.sql`, `002_*.sql`, ...
